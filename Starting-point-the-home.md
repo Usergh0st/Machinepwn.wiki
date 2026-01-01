@@ -1,0 +1,3 @@
+### Welcome to the wiki from the **Machinepwn** project
+
+Hello everyone, this documentation will cover everything about the **Machinepwn** desktop environment. The environment is primarily focused on conducting attacks or penetration tests, but it can also be a perfect environment for everyday use, like your home. While many environments already exist focused on this, **Machinepwn** will stand out for having many more utilities and some tools that help the pentester to be more efficient when attacking machines.
